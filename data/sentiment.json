@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T12:17:16Z",
+  "updated_at": "2026-12-19T11:42:47Z",
   "composite": {
-    "score": 51.4,
+    "score": 45.1,
     "rating": "중립",
     "components": {
-      "cnn_fear_greed": 31.2,
-      "crypto_fear_greed": 10.0,
-      "community_trend": 90,
-      "news_sentiment": 99.7
+      "cnn_fear_greed": 40.4,
+      "crypto_fear_greed": 12.0,
+      "community_trend": 40,
+      "news_sentiment": 100
     },
     "weights": {
       "cnn_fear_greed": 0.35,
@@ -17,7 +17,7 @@
     }
   },
   "cnn_fear_greed": {
-    "score": 31.2,
+    "score": 40.4,
     "rating": "fear",
     "previous_close": 32.0,
     "week_ago": 27.8,
@@ -25,23 +25,23 @@
     "year_ago": 42.4,
     "indicators": {
       "market_momentum_sp500": {
-        "score": 10.0,
+        "score": 14.0,
         "rating": "extreme fear",
         "name_kr": "주가 모멘텀"
       },
       "stock_price_strength": {
-        "score": 36.4,
+        "score": 41.8,
         "rating": "fear",
         "name_kr": "주가 강도"
       },
       "stock_price_breadth": {
-        "score": 38.6,
+        "score": 41.8,
         "rating": "fear",
         "name_kr": "주가 폭"
       },
       "put_call_options": {
-        "score": 16.8,
-        "rating": "extreme fear",
+        "score": 28.4,
+        "rating": "fear",
         "name_kr": "풋/콜 옵션"
       },
       "market_volatility_vix": {
@@ -50,12 +50,12 @@
         "name_kr": "시장 변동성(VIX)"
       },
       "safe_haven_demand": {
-        "score": 56.4,
-        "rating": "greed",
+        "score": 93.6,
+        "rating": "extreme greed",
         "name_kr": "안전자산 수요"
       },
       "junk_bond_demand": {
-        "score": 15.4,
+        "score": 13.4,
         "rating": "extreme fear",
         "name_kr": "정크본드 수요"
       }
@@ -1851,11 +1851,11 @@
       },
       {
         "date": "2026-12-17",
-        "y": 31.2
+        "y": 37.4
       },
       {
         "date": "2026-12-18",
-        "y": 31.2
+        "y": 40.4
       }
     ]
   },
@@ -1865,181 +1865,181 @@
         "rank": 1,
         "ticker": "MU",
         "name": "Micron Technology",
-        "mentions": 1059,
-        "upvotes": 2993,
-        "rank_24h_ago": 3,
-        "mentions_24h_ago": 306
+        "mentions": 612,
+        "upvotes": 1244,
+        "rank_24h_ago": 1,
+        "mentions_24h_ago": 1054
       },
       {
         "rank": 2,
         "ticker": "NVDA",
         "name": "NVIDIA",
-        "mentions": 672,
-        "upvotes": 2054,
-        "rank_24h_ago": 1,
-        "mentions_24h_ago": 818
+        "mentions": 331,
+        "upvotes": 890,
+        "rank_24h_ago": 2,
+        "mentions_24h_ago": 680
       },
       {
         "rank": 3,
         "ticker": "SPY",
         "name": "SPDR S&amp;P 500 ETF Trust",
-        "mentions": 443,
-        "upvotes": 941,
-        "rank_24h_ago": 2,
-        "mentions_24h_ago": 364
+        "mentions": 331,
+        "upvotes": 672,
+        "rank_24h_ago": 3,
+        "mentions_24h_ago": 445
       },
       {
         "rank": 4,
         "ticker": "QQQ",
         "name": "Invesco QQQ ETF",
-        "mentions": 167,
-        "upvotes": 280,
+        "mentions": 146,
+        "upvotes": 219,
         "rank_24h_ago": 4,
-        "mentions_24h_ago": 164
+        "mentions_24h_ago": 166
       },
       {
         "rank": 5,
-        "ticker": "AMD",
-        "name": "AMD",
-        "mentions": 123,
-        "upvotes": 760,
-        "rank_24h_ago": 5,
-        "mentions_24h_ago": 92
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "mentions": 83,
+        "upvotes": 225,
+        "rank_24h_ago": 27,
+        "mentions_24h_ago": 15
       },
       {
         "rank": 6,
-        "ticker": "DTE",
-        "name": "DTE Energy",
+        "ticker": "SPCX",
+        "name": "SpaceX",
         "mentions": 60,
-        "upvotes": 125,
-        "rank_24h_ago": 8,
-        "mentions_24h_ago": 59
+        "upvotes": 159,
+        "rank_24h_ago": 29,
+        "mentions_24h_ago": 15
       },
       {
         "rank": 7,
-        "ticker": "MRNA",
-        "name": "Moderna",
-        "mentions": 60,
-        "upvotes": 180,
-        "rank_24h_ago": 324,
-        "mentions_24h_ago": 1
+        "ticker": "GOOGL",
+        "name": "Alphabet (Google)",
+        "mentions": 54,
+        "upvotes": 172,
+        "rank_24h_ago": 13,
+        "mentions_24h_ago": 30
       },
       {
         "rank": 8,
         "ticker": "SNDK",
         "name": "Sandisk",
-        "mentions": 58,
-        "upvotes": 140,
-        "rank_24h_ago": 15,
-        "mentions_24h_ago": 27
+        "mentions": 54,
+        "upvotes": 93,
+        "rank_24h_ago": 8,
+        "mentions_24h_ago": 58
       },
       {
         "rank": 9,
-        "ticker": "ET",
-        "name": "Energy Transfer Partners",
-        "mentions": 51,
-        "upvotes": 96,
-        "rank_24h_ago": 10,
-        "mentions_24h_ago": 45
+        "ticker": "GOOG",
+        "name": "Alphabet (Google)",
+        "mentions": 46,
+        "upvotes": 283,
+        "rank_24h_ago": 15,
+        "mentions_24h_ago": 29
       },
       {
         "rank": 10,
-        "ticker": "SOXL",
-        "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
-        "mentions": 47,
-        "upvotes": 94,
-        "rank_24h_ago": 12,
-        "mentions_24h_ago": 37
+        "ticker": "DTE",
+        "name": "DTE Energy",
+        "mentions": 46,
+        "upvotes": 93,
+        "rank_24h_ago": 7,
+        "mentions_24h_ago": 61
       },
       {
         "rank": 11,
-        "ticker": "NKE",
-        "name": "Nike",
-        "mentions": 34,
-        "upvotes": 63,
-        "rank_24h_ago": 244,
-        "mentions_24h_ago": 3
+        "ticker": "GM",
+        "name": "General Motors",
+        "mentions": 42,
+        "upvotes": 1304,
+        "rank_24h_ago": 206,
+        "mentions_24h_ago": 1
       },
       {
         "rank": 12,
-        "ticker": "GOOG",
-        "name": "Alphabet (Google)",
-        "mentions": 33,
-        "upvotes": 65,
-        "rank_24h_ago": 7,
-        "mentions_24h_ago": 62
+        "ticker": "BB",
+        "name": "BlackBerry",
+        "mentions": 37,
+        "upvotes": 374,
+        "rank_24h_ago": 44,
+        "mentions_24h_ago": 7
       },
       {
         "rank": 13,
-        "ticker": "AM",
-        "name": "Antero Midstream",
-        "mentions": 33,
-        "upvotes": 125,
-        "rank_24h_ago": 11,
-        "mentions_24h_ago": 33
+        "ticker": "AMD",
+        "name": "AMD",
+        "mentions": 32,
+        "upvotes": 49,
+        "rank_24h_ago": 5,
+        "mentions_24h_ago": 120
       },
       {
         "rank": 14,
-        "ticker": "GOOGL",
-        "name": "Alphabet (Google)",
-        "mentions": 33,
-        "upvotes": 109,
-        "rank_24h_ago": 9,
-        "mentions_24h_ago": 50
+        "ticker": "RDDT",
+        "name": "Reddit",
+        "mentions": 32,
+        "upvotes": 71,
+        "rank_24h_ago": 54,
+        "mentions_24h_ago": 11
       },
       {
         "rank": 15,
-        "ticker": "NBIS",
-        "name": "Nebius Group",
-        "mentions": 28,
-        "upvotes": 25,
-        "rank_24h_ago": 22,
-        "mentions_24h_ago": 20
+        "ticker": "BYD",
+        "name": "Boyd Gaming",
+        "mentions": 29,
+        "upvotes": 9,
+        "rank_24h_ago": 138,
+        "mentions_24h_ago": 2
       },
       {
         "rank": 16,
-        "ticker": "VOO",
-        "name": "Vanguard S&amp;P 500 ETF",
-        "mentions": 27,
-        "upvotes": 76,
-        "rank_24h_ago": 16,
-        "mentions_24h_ago": 26
+        "ticker": "ET",
+        "name": "Energy Transfer Partners",
+        "mentions": 24,
+        "upvotes": 33,
+        "rank_24h_ago": 9,
+        "mentions_24h_ago": 49
       },
       {
         "rank": 17,
-        "ticker": "IT",
-        "name": "Gartner",
-        "mentions": 26,
-        "upvotes": 65,
+        "ticker": "VOO",
+        "name": "Vanguard S&amp;P 500 ETF",
+        "mentions": 22,
+        "upvotes": 83,
         "rank_24h_ago": 17,
         "mentions_24h_ago": 27
       },
       {
         "rank": 18,
-        "ticker": "SPCX",
-        "name": "SpaceX",
+        "ticker": "MSTR",
+        "name": "MicroStrategy",
         "mentions": 22,
-        "upvotes": 47,
-        "rank_24h_ago": 13,
-        "mentions_24h_ago": 26
+        "upvotes": 52,
+        "rank_24h_ago": 18,
+        "mentions_24h_ago": 20
       },
       {
         "rank": 19,
-        "ticker": "MSTR",
-        "name": "MicroStrategy",
-        "mentions": 21,
-        "upvotes": 31,
-        "rank_24h_ago": 6,
-        "mentions_24h_ago": 64
+        "ticker": "NKE",
+        "name": "Nike",
+        "mentions": 20,
+        "upvotes": 56,
+        "rank_24h_ago": 11,
+        "mentions_24h_ago": 33
       },
       {
         "rank": 20,
-        "ticker": "MSFT",
-        "name": "Microsoft",
+        "ticker": "AM",
+        "name": "Antero Midstream",
         "mentions": 20,
-        "upvotes": 55,
-        "rank_24h_ago": 14,
-        "mentions_24h_ago": 27
+        "upvotes": 40,
+        "rank_24h_ago": 12,
+        "mentions_24h_ago": 31
       }
     ],
     "all-crypto": [
@@ -2047,144 +2047,144 @@
         "rank": 1,
         "ticker": "BTC",
         "name": "Bitcoin",
-        "mentions": 113,
-        "upvotes": 441,
+        "mentions": 135,
+        "upvotes": 538,
         "rank_24h_ago": 1,
-        "mentions_24h_ago": 289
+        "mentions_24h_ago": 108
       },
       {
         "rank": 2,
         "ticker": "ETH",
         "name": "Ethereum",
-        "mentions": 21,
-        "upvotes": 81,
+        "mentions": 39,
+        "upvotes": 238,
         "rank_24h_ago": 2,
-        "mentions_24h_ago": 32
+        "mentions_24h_ago": 22
       },
       {
         "rank": 3,
-        "ticker": "ECC",
-        "name": "ECC",
-        "mentions": 7,
-        "upvotes": 31,
-        "rank_24h_ago": 4,
-        "mentions_24h_ago": 15
+        "ticker": "BCH",
+        "name": "Bitcoin Cash",
+        "mentions": 11,
+        "upvotes": 12,
+        "rank_24h_ago": 13,
+        "mentions_24h_ago": 3
       },
       {
         "rank": 4,
-        "ticker": "MSTR",
-        "name": "MicroStrategy tokenized stock FTX",
-        "mentions": 6,
-        "upvotes": 18,
+        "ticker": "ECC",
+        "name": "ECC",
+        "mentions": 8,
+        "upvotes": 8,
         "rank_24h_ago": 3,
-        "mentions_24h_ago": 21
+        "mentions_24h_ago": 6
       },
       {
         "rank": 5,
-        "ticker": "BCH",
-        "name": "Bitcoin Cash",
+        "ticker": "MSTR",
+        "name": "MicroStrategy tokenized stock FTX",
         "mentions": 5,
-        "upvotes": 3,
-        "rank_24h_ago": 27,
-        "mentions_24h_ago": 0
+        "upvotes": 11,
+        "rank_24h_ago": 4,
+        "mentions_24h_ago": 6
       },
       {
         "rank": 6,
         "ticker": "SOL",
         "name": "Solana",
-        "mentions": 4,
-        "upvotes": 11,
-        "rank_24h_ago": 40,
-        "mentions_24h_ago": 1
+        "mentions": 3,
+        "upvotes": 4,
+        "rank_24h_ago": 5,
+        "mentions_24h_ago": 4
       },
       {
         "rank": 7,
-        "ticker": "LTC",
-        "name": "Litecoin",
-        "mentions": 3,
-        "upvotes": 4,
-        "rank_24h_ago": 11,
-        "mentions_24h_ago": 3
+        "ticker": "OG",
+        "name": "OG Fan Token",
+        "mentions": 2,
+        "upvotes": 2,
+        "rank_24h_ago": 48,
+        "mentions_24h_ago": 2
       },
       {
         "rank": 8,
-        "ticker": "SHA",
-        "name": "Safe Haven",
-        "mentions": 3,
-        "upvotes": 13,
-        "rank_24h_ago": 15,
-        "mentions_24h_ago": 3
-      },
-      {
-        "rank": 9,
-        "ticker": "ID",
-        "name": "Everest",
-        "mentions": 3,
-        "upvotes": 6,
-        "rank_24h_ago": 6,
-        "mentions_24h_ago": 7
-      },
-      {
-        "rank": 10,
-        "ticker": "LINK",
-        "name": "Chainlink",
-        "mentions": 2,
-        "upvotes": 8,
-        "rank_24h_ago": 30,
-        "mentions_24h_ago": 1
-      },
-      {
-        "rank": 11,
         "ticker": "FTX",
         "name": "FintruX Network",
         "mentions": 2,
-        "upvotes": 5,
-        "rank_24h_ago": 16,
-        "mentions_24h_ago": 3
+        "upvotes": 9,
+        "rank_24h_ago": 9,
+        "mentions_24h_ago": 2
       },
       {
-        "rank": 12,
+        "rank": 9,
         "ticker": "HD",
         "name": "HubDao",
         "mentions": 2,
         "upvotes": 3,
-        "rank_24h_ago": 119,
-        "mentions_24h_ago": 0
-      },
-      {
-        "rank": 13,
-        "ticker": "USDT",
-        "name": "Tether",
-        "mentions": 1,
-        "upvotes": 2,
-        "rank_24h_ago": 26,
-        "mentions_24h_ago": 1
-      },
-      {
-        "rank": 14,
-        "ticker": "XRP",
-        "name": "XRP",
-        "mentions": 1,
-        "upvotes": -4,
-        "rank_24h_ago": 19,
+        "rank_24h_ago": 10,
         "mentions_24h_ago": 2
       },
       {
-        "rank": 15,
-        "ticker": "USDC",
-        "name": "USD Coin",
+        "rank": 10,
+        "ticker": "ID",
+        "name": "Everest",
+        "mentions": 2,
+        "upvotes": 12,
+        "rank_24h_ago": 7,
+        "mentions_24h_ago": 3
+      },
+      {
+        "rank": 11,
+        "ticker": "USDT",
+        "name": "Tether",
         "mentions": 1,
         "upvotes": 1,
-        "rank_24h_ago": 20,
+        "rank_24h_ago": 11,
+        "mentions_24h_ago": 1
+      },
+      {
+        "rank": 12,
+        "ticker": "XRP",
+        "name": "XRP",
+        "mentions": 1,
+        "upvotes": 1,
+        "rank_24h_ago": 12,
+        "mentions_24h_ago": 1
+      },
+      {
+        "rank": 13,
+        "ticker": "LTC",
+        "name": "Litecoin",
+        "mentions": 1,
+        "upvotes": 1,
+        "rank_24h_ago": 6,
+        "mentions_24h_ago": 4
+      },
+      {
+        "rank": 14,
+        "ticker": "ADA",
+        "name": "Cardano",
+        "mentions": 1,
+        "upvotes": 0,
+        "rank_24h_ago": 0,
+        "mentions_24h_ago": 0
+      },
+      {
+        "rank": 15,
+        "ticker": "LINK",
+        "name": "Chainlink",
+        "mentions": 1,
+        "upvotes": 1,
+        "rank_24h_ago": 14,
         "mentions_24h_ago": 1
       },
       {
         "rank": 16,
-        "ticker": "XLM",
-        "name": "Stellar",
+        "ticker": "USDC",
+        "name": "USD Coin",
         "mentions": 1,
-        "upvotes": 9,
-        "rank_24h_ago": 31,
+        "upvotes": 2,
+        "rank_24h_ago": 15,
         "mentions_24h_ago": 1
       },
       {
@@ -2192,9 +2192,9 @@
         "ticker": "XMR",
         "name": "Monero",
         "mentions": 1,
-        "upvotes": 0,
-        "rank_24h_ago": 32,
-        "mentions_24h_ago": 0
+        "upvotes": 1,
+        "rank_24h_ago": 17,
+        "mentions_24h_ago": 1
       },
       {
         "rank": 18,
@@ -2202,108 +2202,113 @@
         "name": "TRON",
         "mentions": 1,
         "upvotes": 1,
-        "rank_24h_ago": 33,
+        "rank_24h_ago": 18,
         "mentions_24h_ago": 1
       },
       {
         "rank": 19,
-        "ticker": "ZEC",
-        "name": "Zcash",
+        "ticker": "DOGE",
+        "name": "Dogecoin",
         "mentions": 1,
-        "upvotes": 1,
-        "rank_24h_ago": 35,
+        "upvotes": 4,
+        "rank_24h_ago": 19,
         "mentions_24h_ago": 0
       },
       {
         "rank": 20,
-        "ticker": "OMG",
-        "name": "OMG Network",
+        "ticker": "ZEC",
+        "name": "Zcash",
         "mentions": 1,
         "upvotes": 1,
-        "rank_24h_ago": 36,
-        "mentions_24h_ago": 1
+        "rank_24h_ago": 19,
+        "mentions_24h_ago": 0
       }
     ]
   },
   "crypto_sentiment": {
     "fear_greed": {
-      "value": 10,
+      "value": 12,
       "classification": "Extreme Fear",
-      "timestamp": "1797552000"
+      "timestamp": "1797638400"
     },
     "trending": [
-      {
-        "name": "NATIX Network",
-        "symbol": "NATIX",
-        "market_cap_rank": 816,
-        "score": 0,
-        "price_btc": 5.528487670456722e-09
-      },
       {
         "name": "Bitcoin",
         "symbol": "BTC",
         "market_cap_rank": 1,
-        "score": 1,
-        "price_btc": 0.9981063744900284
+        "score": 0,
+        "price_btc": 0.9995606785693242
       },
       {
         "name": "Hyperliquid",
         "symbol": "HYPE",
         "market_cap_rank": 10,
+        "score": 1,
+        "price_btc": 0.001405238113901283
+      },
+      {
+        "name": "Bittensor",
+        "symbol": "TAO",
+        "market_cap_rank": 40,
         "score": 2,
-        "price_btc": 0.0014275420902893573
+        "price_btc": 0.0038305822113349833
       },
       {
-        "name": "Ondo",
-        "symbol": "ONDO",
-        "market_cap_rank": 65,
+        "name": "Sui",
+        "symbol": "SUI",
+        "market_cap_rank": 32,
         "score": 3,
-        "price_btc": 4.581820170396559e-06
+        "price_btc": 1.3105807668816634e-05
       },
       {
-        "name": "World Liberty Financial",
-        "symbol": "WLFI",
-        "market_cap_rank": 152,
+        "name": "Pons",
+        "symbol": "PONS",
+        "market_cap_rank": 227,
         "score": 4,
-        "price_btc": 1.4762819581182896e-07
+        "price_btc": 3.228175790669464e-06
       },
       {
-        "name": "Ethereum",
-        "symbol": "ETH",
-        "market_cap_rank": 2,
+        "name": "Ethena",
+        "symbol": "ENA",
+        "market_cap_rank": 48,
         "score": 5,
-        "price_btc": 0.03224012454605789
+        "price_btc": 2.6109040852819173e-06
       },
       {
-        "name": "NEAR Protocol",
-        "symbol": "NEAR",
-        "market_cap_rank": 25,
+        "name": "Solana",
+        "symbol": "SOL",
+        "market_cap_rank": 7,
         "score": 6,
-        "price_btc": 5.0384238791537105e-05
+        "price_btc": 0.0012728914174857473
       },
       {
-        "name": "GenLayer",
-        "symbol": "GEN",
-        "market_cap_rank": 755,
+        "name": "GALA",
+        "symbol": "GALA",
+        "market_cap_rank": 360,
         "score": 7,
-        "price_btc": 5.83975872657726e-07
+        "price_btc": 2.126549124497302e-08
       },
       {
-        "name": "Zcash",
-        "symbol": "ZEC",
-        "market_cap_rank": 11,
+        "name": "Momentum",
+        "symbol": "MMT",
+        "market_cap_rank": 455,
         "score": 8,
-        "price_btc": 0.014440539365131712
+        "price_btc": 3.9359810786231235e-06
       },
       {
-        "name": "Monad",
-        "symbol": "MON",
-        "market_cap_rank": 136,
+        "name": "Pump.fun",
+        "symbol": "PUMP",
+        "market_cap_rank": 67,
         "score": 9,
-        "price_btc": 1.816088721858466e-07
+        "price_btc": 6.038281033217657e-08
       }
     ],
     "fear_greed_history": [
+      {
+        "date": "2026-12-19",
+        "value": 12,
+        "classification": "Extreme Fear"
+      },
       {
         "date": "2026-12-18",
         "value": 10,
@@ -2448,70 +2453,65 @@
         "date": "2026-11-20",
         "value": 12,
         "classification": "Extreme Fear"
-      },
-      {
-        "date": "2026-11-19",
-        "value": 10,
-        "classification": "Extreme Fear"
       }
     ]
   },
   "finnhub": [
     {
       "symbol": "AAPL",
-      "articles_this_week": 250,
-      "bullish_pct": 68.9,
-      "bearish_pct": 31.1,
-      "buzz_score": 8.33
-    },
-    {
-      "symbol": "MSFT",
       "articles_this_week": 249,
-      "bullish_pct": 66.1,
-      "bearish_pct": 33.9,
+      "bullish_pct": 83.0,
+      "bearish_pct": 17.0,
       "buzz_score": 8.3
     },
     {
-      "symbol": "GOOGL",
+      "symbol": "MSFT",
       "articles_this_week": 248,
-      "bullish_pct": 75.0,
-      "bearish_pct": 25.0,
+      "bullish_pct": 73.2,
+      "bearish_pct": 26.8,
       "buzz_score": 8.27
+    },
+    {
+      "symbol": "GOOGL",
+      "articles_this_week": 247,
+      "bullish_pct": 73.3,
+      "bearish_pct": 26.7,
+      "buzz_score": 8.23
     },
     {
       "symbol": "AMZN",
-      "articles_this_week": 248,
+      "articles_this_week": 246,
       "bullish_pct": 66.7,
       "bearish_pct": 33.3,
-      "buzz_score": 8.27
+      "buzz_score": 8.2
     },
     {
       "symbol": "TSLA",
-      "articles_this_week": 244,
-      "bullish_pct": 64.9,
-      "bearish_pct": 35.1,
-      "buzz_score": 8.13
+      "articles_this_week": 238,
+      "bullish_pct": 52.4,
+      "bearish_pct": 47.6,
+      "buzz_score": 7.93
     },
     {
       "symbol": "NVDA",
-      "articles_this_week": 250,
-      "bullish_pct": 71.0,
-      "bearish_pct": 29.0,
-      "buzz_score": 8.33
+      "articles_this_week": 247,
+      "bullish_pct": 59.1,
+      "bearish_pct": 40.9,
+      "buzz_score": 8.23
     },
     {
       "symbol": "META",
       "articles_this_week": 247,
-      "bullish_pct": 57.8,
-      "bearish_pct": 42.2,
+      "bullish_pct": 67.4,
+      "bearish_pct": 32.6,
       "buzz_score": 8.23
     },
     {
       "symbol": "SPY",
-      "articles_this_week": 247,
-      "bullish_pct": 61.1,
-      "bearish_pct": 38.9,
-      "buzz_score": 8.23
+      "articles_this_week": 250,
+      "bullish_pct": 58.9,
+      "bearish_pct": 41.1,
+      "buzz_score": 8.33
     }
   ]
 }
